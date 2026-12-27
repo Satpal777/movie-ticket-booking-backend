@@ -17,25 +17,32 @@
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
     "cors": "^2.8.6",
-    "dotenv": "^17.4.1",
-    "drizzle-orm": "^0.45.2",
-    "express": "^5.2.1",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
-    "nodemailer": "^8.0.5",
-    "pg": "^8.20.0",
-    "postgres": "^3.4.9",
-    "zod": "^4.3.6"
+    "nodemailer": "^11.4.1",
+    "pg": "^8.23.1",
+    "postgres": "^4.4.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^25.6.0",
-    "@types/nodemailer": "^8.0.0",
-    "@types/pg": "^8.20.0",
-    "drizzle-kit": "^0.31.10",
-    "tsc-watch": "^7.2.0",
-    "tsx": "^4.21.0",
-    "typescript": "^6.0.2"
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11",
+    "tsc-watch": "^7.2.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "^8.0.0",
+      "esbuild": "^0.28.2",
+      "semver": "^7.8.6"
+    }
   }
 }
