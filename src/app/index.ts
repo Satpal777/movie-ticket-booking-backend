@@ -10,7 +10,7 @@ export function createApplication(): Express {
     const app = express();
 
     app.use(cors({
-        origin: ["https://chainmoj.satpal.cloud"],
+        origin: ["https://movie-ticket-booking-frontend-three.vercel.app"],
         credentials: true
     }));
 
